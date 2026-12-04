@@ -1,0 +1,82 @@
+body{
+    background-color: black;
+}
+
+.PaivaIndex{
+    border-radius: 300px;
+    width: 200px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+.choraoIndex{
+    border-radius: 300px;
+    width: 200px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+.racionaisIndex{
+    border-radius: 300px;
+    width: 200px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+.paivaPIndex{
+    font-size: 25px;
+    color: white;
+}
+
+.choraoPIndex{
+    font-size: 25px;
+    color: white;
+}
+
+.racionaisPIndex{
+    font-size: 25px;
+    color: white;
+}
+
+.imgPaiva{
+    border-radius: 300px;
+    width: 200px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+.imgChorao{
+    border-radius: 300px;
+    width: 200px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+.imgRacionais{
+    border-radius: 300px;
+    width: 200px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+.textos{
+    color: white;
+    font-family: 'Century Gothic', 'Segoe UI', sans-serif;
+}
+
+.btnVoltar{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    width: 100px;
+    padding: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.btnVoltar:hover{
+    background-color: rgb(172, 172, 172);
+    transition: all 0.3s ease;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;          
+  align-items: center;             
+  height: 100vh;
+}
